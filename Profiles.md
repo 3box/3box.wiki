@@ -1,7 +1,12 @@
 # 3Box Profiles
 
 ## Overview
-3Box Profiles are a way to store and share decentralized user data. Profiles simplify the onboarding experience for decentralized applications by providing users with a streamlined registration process, while providing developers with a single, indexed, simple-to-query user dataset where they can read public data about the user, or request access to their private data. Dapps can also create and save private Dapp Profiles to 3Box.
+Profiles are how user data is organized in 3Box, and make it simple to store and share aggregated user data. 
+Shared profiles simplifies the onboarding experience for decentralized applications by providing users with a streamlined registration process, while providing developers with a convenient, simple-to-query dataset where they can learn more about the user. 
+
+Dapps can also create and save a private Profile in 3Box for their own use.
+
+Private data saved in 3Box is governed by user consent, which means the user is in control.
 
 ## Profile Types
 
