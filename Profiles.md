@@ -1,7 +1,7 @@
 # 3Box Profiles
 
 ## Overview
-Profiles are how user data is organized in 3Box, and make it simple to store and share aggregated user data. 
+Profiles are how user data is organized in 3Box, and make it simple to store and share user data. 
 Shared profiles simplifies the onboarding experience for decentralized applications by providing users with a streamlined registration process, while providing developers with a convenient, simple-to-query dataset where they can learn more about the user. 
 
 Dapps can also create and save a private Profile in 3Box for their own use.
