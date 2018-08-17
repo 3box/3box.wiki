@@ -10,16 +10,33 @@ Private data saved in 3Box is governed by user consent, which means the user is 
 
 ## Profile Types
 
-### User Profile
+### Ethereum Profile
+The 3Box dapp will allow users to create an Ethereum profile, add public and private data to it, and view their network activity.
+
 #### Public User Profile
+The public Ethereum Profile contains data that helps others identify and trust you on the network. This data is particularly helpful when considering search and discoverability on p2p platforms.
+
 ##### Name
+The user can choose to identify as whatever he/she/it wants. Names are non-unique. They're similar to a twitter name (not a twitter handle).
+
 ##### Photo
+The user can choose to identify as whatever he/she/it wants. Photos are non-unique.
+
 ##### DID
+The Decentralized Identifier associated with the user's 3Box.
+
 ##### Ethereum Address
+The Ethereum address of the user.
+
 ##### Linked Accounts
+Other public accounts controlled by the user. Can include LinkedIn, Twitter, GitHub, etc.
+
 #### Private User Profile
+
 ##### Email Address
+
 ### Dapp Profile
+
 #### Private Profile Only
 
 ## Benefits
