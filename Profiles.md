@@ -8,6 +8,20 @@ Dapps can also create and save a private Profile in 3Box for their own use.
 
 Private data saved in 3Box is governed by user consent, which means the user is in control.
 
+## Benefits
+
+### Onboard rich user profiles with one click. (Conveniently get user data)
+Because onboarding new users to your dapp is difficult. (Get user data. Facebook Connect value proposition.)
+* A single, convenient way to access all relevant user data upon first arrival
+* A public profile (where I can get things like name, photo, and linked accounts)
+* A private profile (where I can get things like email)
+* A simple way to skim and query this data
+
+### Store user data in a decentralized and interoperable way. (Securely set user data)
+We enable you to improve and/or decentralize your dapp’s data infrastructure.
+* A way to add data to profiles that is free
+* A way to add data to profiles that avoids naming collisions
+
 ## Profile Types
 
 ### Ethereum Profile
@@ -38,20 +52,6 @@ Other public accounts controlled by the user. Can include LinkedIn, Twitter, Git
 ### Dapp Profile
 
 #### Private Profile Only
-
-## Benefits
-
-### Onboard rich user profiles with one click. (Conveniently get user data)
-Because onboarding new users to your dapp is difficult. (Get user data. Facebook Connect value proposition.)
-* A single, convenient way to access all relevant user data upon first arrival
-* A public profile (where I can get things like name, photo, and linked accounts)
-* A private profile (where I can get things like email)
-* A simple way to skim and query this data
-
-### Store user data in a decentralized and interoperable way. (Securely set user data)
-We enable you to improve and/or decentralize your dapp’s data infrastructure.
-* A way to add data to profiles that is free
-* A way to add data to profiles that avoids naming collisions
 
 ## Partners
 
