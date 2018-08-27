@@ -14,7 +14,7 @@ Welcome to the 3box project wiki! Below you'll find an overview of the 3Box tech
 
 ### For Our Community
 👍 Want to collaborate on code? Submit an issue or a PR!  
-🐱 Want to chat with our community or ask questions? [Join our chat!] (https://chat.uport.me/#/room/#3box:chat.uport.me)
+🐱 Want to chat with our community or ask questions? [Join our chat!](https://chat.uport.me/#/room/#3box:chat.uport.me)
 
 # Table of Contents
 
