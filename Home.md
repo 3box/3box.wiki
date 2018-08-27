@@ -1,7 +1,7 @@
 # 🔴ACTIVE DEVELOPMENT
 We are building this wiki live as we go, so for the next few days links may be broken and other small issues may arise, but we are working to squash all of these bugs and expect to be complete in the next week.
 
-# 3Box Project Wiki
+# 3Box Wiki
 Welcome to the 3box project wiki! Below you'll find an overview of the 3Box technology, as well as additional information that we've captured along the way. 
 
 ## Quick Links
