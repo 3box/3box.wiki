@@ -1,10 +1,10 @@
 # Overview
 3Box is a distributed database that supports public and private data for Ethereum users. All data is publicly available, but private data can only be decrypted by those to whom the user has provided permission. 
 
-#### Create an Ethereum Profile
+### Create an Ethereum Profile
 Go to https://www.3box.io to create an Ethereum Profile. 
 
-#### Read an Ethereum Profile
+### Read an Ethereum Profile
 Install 3box-js to support 3Box in your dapp.
 
 ## Components
