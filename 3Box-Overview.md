@@ -10,12 +10,17 @@ Install 3box-js to support 3Box in your dapp.
 ## Components
 3box consists of two major components `3box-root-hash-tracker` which is a server component and `3box-js` which is a client side library. Together they are used to keep track of user data stored in `orbit-db` instances.
 
-#### 3box-js
+### 3box-js
 3box-js is the client side library used to read, write, and delete public and private data associated with the user.
 
 [*3box-js data structure specification*](./3BOX-JS-DATA-STRUCTURE.md)
 
 [*3box-js api specification*](./3BOX-JS-API.md)
+
+### 3box-root-hash-tracker
+The root hash tracker is a server utilizing a REST-API that is used to associate an Ethereum address with an IPFS Root Hash.
+
+[*3box-root-hash-tracker specification*](./3BOX-ROOT-HASH-TRACKER.md)
 
 # Architecture
 3Box utilizes a mostly decentralized approach to user data management on web3. 
@@ -25,10 +30,6 @@ The User Hash is a hash of the Root Object, therefore this changes with every up
 
 Each user has its own separate IPFS data structure in 3box. This data structure consists of thee parts; the public profile, the private data store, and a root object that points to the latest versions of these. As long as the user has access to the hash of the root object it can retrieve the entire data store from the ipfs network.
 
-### 3box-root-hash-tracker
-The root hash tracker is a REST-API that is used to associate an ethereum address with an ipfs hash.
-
-[*3box-root-hash-tracker specification*](./3BOX-ROOT-HASH-TRACKER.md)
 
 ## Root Object
 The root object is an IPLD formatted IPFS object that contains a link to the latest hash of the public profile and a link to the latest hash of the private data store. It has the following structure:
