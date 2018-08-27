@@ -1,8 +1,22 @@
-Welcome to the 3box documentation site!
+# 3Box Project Wiki
+Welcome to the 3box project wiki! Below you'll find an overview of the 3Box technology, as well as additional information that we've captured along the way. 
+
+## Quick Links
+For Users: Want to create an Ethereum Profile? [Create one here!](https://www.3box.io)
+
+For Dapp Developers: Want to integrate 3Box data? [Explore 3box-js](https://github.com/uport-project/3box-js)
+
+For GitHub Community: Want to collaborate? Submit an issue! 👍 
+
+# Table of Contents
 1. 3Box Overview
+
 1a. 3Box Architecture
+
 1b. 3Box Public Profiles
+
 1c. 3Box Private Data Store
+
 2. 3Box API
 3. 3Box Dapp
 4. 3Box FAQs
