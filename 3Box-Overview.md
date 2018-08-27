@@ -5,7 +5,7 @@
 Go to https://www.3box.io to create an Ethereum Profile. 
 
 ### Integrate with 3Box
-Install 3box-js to support 3Box in your dapp.
+Install 3box-js to support 3Box data in your dapp.
 
 ## Components
 3box consists of two major components `3box-root-hash-tracker` which is a server component and `3box-js` which is a client side library. Together they are used to keep track of user data stored in `orbit-db` instances.
