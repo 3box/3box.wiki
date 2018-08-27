@@ -1,4 +1,4 @@
-# 🔴ACTIVE DEVELOPMENT
+# 🔴
 We are building this wiki live as we go, so for the next few days links may be broken and other small issues may arise, but we are working to squash all of these bugs and expect to be complete in the next week.
 
 # 3Box Wiki
