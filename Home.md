@@ -17,11 +17,11 @@ Welcome to the 3box project wiki! Below you'll find an overview of the 3Box tech
 
 1. 3Box Overview
 
-1a. 3Box Architecture
+     1a. 3Box Architecture
 
-1b. 3Box Public Profiles
+     1b. 3Box Public Profiles
 
-1c. 3Box Private Data Store
+     1c. 3Box Private Data Store
 
 2. 3Box API
 
