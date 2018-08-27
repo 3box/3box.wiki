@@ -4,7 +4,7 @@
 ### Create an Ethereum Profile
 Go to https://www.3box.io to create an Ethereum Profile. 
 
-### Read an Ethereum Profile
+### Integrate with 3Box
 Install 3box-js to support 3Box in your dapp.
 
 ## Components
