@@ -7,7 +7,7 @@ Welcome to the 3box project wiki! Below you'll find an overview of the 3Box tech
 👤 Want to create an Ethereum Profile? [Create one here!](https://www.3box.io)
 
 ### For Ethereum Dapp Developers
-👩‍💻 For Dapp Developers: Want to integrate 3Box data? [Explore 3box-js](https://www.github.com/uport-project/3box-js)
+👩‍💻 Want to integrate 3Box data? [Explore 3box-js](https://www.github.com/uport-project/3box-js)
 
 ### For Our Community
 👍 Want to collaborate on code? Submit an issue or a PR!  
